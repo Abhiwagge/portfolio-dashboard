@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abhishek Wagge - Data Analyst / Data Engineer</title>
+<meta name="description" content="Abhishek Wagge - Data Analyst and Data Engineer.
+5 data projects with the real dashboards, charts and SQL behind them.">
+<style>
+  :root {
+    --bg:#0b1220; --card:#111c33; --line:#1e2d4d; --text:#e6edf7;
+    --mut:#93a4c3; --accent:#38bdf8; --accent2:#22d3ee; --gold:#fbbf24;
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:'Segoe UI',system-ui,-apple-system,sans-serif; line-height:1.6;
+  }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 20px; }
+  header {
+    padding:64px 0 40px; border-bottom:1px solid var(--line);
+    background:radial-gradient(1000px 400px at 15% -10%, rgba(56,189,248,.18), transparent 60%);
+  }
+  h1 { font-size:42px; margin:0 0 6px; letter-spacing:-.5px; }
+  h2 { font-size:26px; margin:56px 0 18px; }
+  .role { color:var(--accent); font-size:19px; margin:0 0 14px; }
+  .lede { color:var(--mut); max-width:760px; margin:0 0 22px; font-size:16.5px; }
+  .cta a {
+    display:inline-block; margin:0 10px 10px 0; padding:11px 20px; border-radius:9px;
+    text-decoration:none; font-weight:600; font-size:14.5px;
+    background:var(--accent); color:#05203a;
+  }
+  .cta a.alt { background:transparent; border:1px solid var(--accent); color:var(--accent); }
+  .stats { display:flex; flex-wrap:wrap; gap:26px; margin-top:26px; }
+  .stat span { display:block; color:var(--mut); font-size:12.5px; text-transform:uppercase; letter-spacing:.08em; }
+  .stat b { font-size:28px; color:var(--gold); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(330px,1fr)); gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .card h3 { margin:0 0 4px; font-size:18.5px; }
+  .card-head { display:flex; justify-content:space-between; align-items:flex-start; gap:10px; }
+  .tag { font-size:12px; color:var(--accent2); border:1px solid var(--line); padding:3px 9px; border-radius:99px; white-space:nowrap; }
+  .stack { color:var(--mut); font-size:13px; margin:6px 0 12px; font-family:Consolas,monospace; }
+  .thumbs { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-top:12px; }
+  .thumbs img { width:100%; border-radius:8px; border:1px solid var(--line); background:#fff; }
+  .card-link { display:inline-block; margin-top:14px; color:var(--accent); text-decoration:none; font-weight:600; font-size:14px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+  figure { margin:0; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px; }
+  figure img { width:100%; border-radius:8px; background:#fff; }
+  figcaption { font-size:12.5px; color:var(--mut); margin-top:8px; display:flex; justify-content:space-between; }
+  .lab { color:var(--gold); font-size:11px; letter-spacing:.06em; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip { background:var(--card); border:1px solid var(--line); border-radius:99px; padding:6px 13px; font-size:13.5px; }
+  footer { border-top:1px solid var(--line); margin-top:60px; padding:28px 0 50px; color:var(--mut); font-size:13.5px; }
+  .note { color:var(--mut); font-size:13.5px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Abhishek Wagge</h1>
+    <p class="role">Data Analyst &middot; Data Engineer</p>
+    <p class="lede">B.Com (2025) with two data internships - cleaning
+    transaction data, building the dashboards and SQL behind them, and
+    presenting the findings to the people who act on them. Every chart on
+    this page was produced by the analysis code in the repositories below.</p>
+    <div class="cta">
+      <a href="mailto:abhishekwagge6363@gmail.com">Email me</a>
+      <a class="alt" href="https://linkedin.com/in/linkedin.com/in/abhishekwagge" target="_blank">LinkedIn</a>
+      <a class="alt" href="https://github.com/Abhiwagge" target="_blank">GitHub</a>
+      <a class="alt" href="#projects">See the work</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><span>Data projects</span><b>5</b></div>
+      <div class="stat"><span>Charts produced</span><b>31</b></div>
+      <div class="stat"><span>Internships</span><b>2</b></div>
+      <div class="stat"><span>Based in</span><b>Hyderabad</b></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2 id="projects">Projects</h2>
+  <div class="grid">
+        <article class="card" id="project-blinkit">
+          <div class="card-head">
+            <h3>Blinkit Sales Dashboard</h3>
+            <span class="tag">Data Analyst</span>
+          </div>
+          <p class="stack">Power BI, DAX, Power Query, Excel</p>
+          <p>A Power BI sales dashboard for quick-commerce grocery demand - DAX measures, Power Query cleaning and an Excel hand-off for the merchandising team.</p>
+          <div class="thumbs"><img loading="lazy" src="assets/power_bi_dashboard_for_blinkit__sales_insights_and (2).jpg" alt="power_bi_dashboard_for_blinkit__sales_insights_and (2).jpg"></div>
+          <a class="card-link" target="_blank" href="https://github.com/Abhiwagge/Blinkit-Sales-Dashboard-Power-BI-Project">View the repository &rarr;</a>
+        </article>
+        <article class="card" id="project-diwali">
+          <div class="card-head">
+            <h3>Diwali Sales &amp; Customer Segmentation</h3>
+            <span class="tag">Data Analyst</span>
+          </div>
+          <p class="stack">Python, Pandas, Seaborn, Matplotlib</p>
+          <p>11,252 Diwali orders analysed with Python and Seaborn to segment buyers by age, gender, state and occupation, then turned into the five KPIs the category team reviews.</p>
+          <div class="thumbs"><img loading="lazy" src="assets/gender.png" alt="Gender"><img loading="lazy" src="assets/gender_by_amount.png" alt="Gender by Amount"><img loading="lazy" src="assets/age_group.png" alt="Age Group"><img loading="lazy" src="assets/amount_by_age_group.png" alt="Amount by Age Group"></div>
+          <a class="card-link" target="_blank" href="https://github.com/Abhiwagge/Diwali_Sales_Analyst_project">View the repository &rarr;</a>
+        </article>
+        <article class="card" id="project-flipkart">
+          <div class="card-head">
+            <h3>Flipkart E-Commerce Product Analysis</h3>
+            <span class="tag">Data Analyst</span>
+          </div>
+          <p class="stack">Python, Pandas, NumPy, Matplotlib</p>
+          <p>A product-catalogue study of 3,000+ Flipkart listings - price distribution, discount depth and rating patterns - to explain where value actually sits.</p>
+          <div class="thumbs"><img loading="lazy" src="assets/retail_price.png" alt="retail_price.png"><img loading="lazy" src="assets/product_rating.png" alt="product_rating.png"><img loading="lazy" src="assets/chart_42.png" alt="chart_42.png"><img loading="lazy" src="assets/correlation_matrix.png" alt="Correlation Matrix"></div>
+          <a class="card-link" target="_blank" href="https://github.com/Abhiwagge/Flipkart-E-Commerce-Product-Analysis-Using-Python">View the repository &rarr;</a>
+        </article>
+        <article class="card" id="project-pizza">
+          <div class="card-head">
+            <h3>Pizza Sales SQL Analysis</h3>
+            <span class="tag">Data Analyst</span>
+          </div>
+          <p class="stack">SQL (CTEs, Window Functions, Subqueries), MySQL</p>
+          <p>A MySQL query library over the Pizza Sales order data: category revenue contribution, peak ordering hours and top-revenue pizzas, written as CTEs and window functions.</p>
+          <div class="thumbs"></div>
+          
+        </article>
+        <article class="card" id="project-hotel">
+          <div class="card-head">
+            <h3>Hotel Reservation Operations Analytics</h3>
+            <span class="tag">Data Analyst</span>
+          </div>
+          <p class="stack">MySQL, Excel, Data Quality &amp; Validation</p>
+          <p>A MySQL and Excel operations model for hotel bookings - cancellations, occupancy and data-quality checks before the numbers are used for anything.</p>
+          <div class="thumbs"></div>
+          
+        </article></div>
+
+  <h2 id="charts">Every chart, from every project</h2>
+  <p class="note">These are the real figures from the analysis runs - the
+  same images that sit in the repositories.</p>
+  <div class="gallery" style="margin-top:16px"><figure><img loading="lazy" src="assets/retail_price.png" alt="retail price.png"><figcaption>retail price.png<span class="lab">FLIPKART</span></figcaption></figure><figure><img loading="lazy" src="assets/product_rating.png" alt="product rating.png"><figcaption>product rating.png<span class="lab">FLIPKART</span></figcaption></figure><figure><img loading="lazy" src="assets/chart_42.png" alt="chart 42.png"><figcaption>chart 42.png<span class="lab">FLIPKART</span></figcaption></figure><figure><img loading="lazy" src="assets/correlation_matrix.png" alt="Correlation Matrix"><figcaption>Correlation Matrix<span class="lab">FLIPKART</span></figcaption></figure><figure><img loading="lazy" src="assets/top_10_brands.png" alt="Top 10 Brands"><figcaption>Top 10 Brands<span class="lab">FLIPKART</span></figcaption></figure><figure><img loading="lazy" src="assets/top_categories.png" alt="Top Categories"><figcaption>Top Categories<span class="lab">FLIPKART</span></figcaption></figure><figure><img loading="lazy" src="assets/retail_price_distribution.png" alt="Retail Price Distribution"><figcaption>Retail Price Distribution<span class="lab">FLIPKART</span></figcaption></figure><figure><img loading="lazy" src="assets/rating_distribution.png" alt="Rating Distribution"><figcaption>Rating Distribution<span class="lab">FLIPKART</span></figcaption></figure><figure><img loading="lazy" src="assets/price_vs_rating.png" alt="Price vs Rating"><figcaption>Price vs Rating<span class="lab">FLIPKART</span></figcaption></figure><figure><img loading="lazy" src="assets/gender.png" alt="Gender"><figcaption>Gender<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/gender_by_amount.png" alt="Gender by Amount"><figcaption>Gender by Amount<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/age_group.png" alt="Age Group"><figcaption>Age Group<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/amount_by_age_group.png" alt="Amount by Age Group"><figcaption>Amount by Age Group<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/orders_by_states.png" alt="Orders by States"><figcaption>Orders by States<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/amount_by_states.png" alt="Amount by States"><figcaption>Amount by States<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/marital_status.png" alt="Marital_Status"><figcaption>Marital_Status<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/amount_by_marital_status.png" alt="Amount by Marital_Status"><figcaption>Amount by Marital_Status<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/amount_by_occupation.png" alt="Amount by Occupation"><figcaption>Amount by Occupation<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/occupation.png" alt="Occupation"><figcaption>Occupation<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/product_category.png" alt="Product_Category"><figcaption>Product_Category<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/amount_by_product_category.png" alt="Amount by Product_Category"><figcaption>Amount by Product_Category<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/amount_by_product_id.png" alt="Amount by Product_ID"><figcaption>Amount by Product_ID<span class="lab">DIWALI</span></figcaption></figure><figure><img loading="lazy" src="assets/01_monthly_revenue_trend.png" alt="01 monthly revenue trend.png"><figcaption>01 monthly revenue trend.png<span class="lab"></span></figcaption></figure><figure><img loading="lazy" src="assets/02_revenue_by_category.png" alt="02 revenue by category.png"><figcaption>02 revenue by category.png<span class="lab"></span></figcaption></figure><figure><img loading="lazy" src="assets/03_top10_products.png" alt="03 top10 products.png"><figcaption>03 top10 products.png<span class="lab"></span></figcaption></figure><figure><img loading="lazy" src="assets/04_order_status_pie.png" alt="04 order status pie.png"><figcaption>04 order status pie.png<span class="lab"></span></figcaption></figure><figure><img loading="lazy" src="assets/05_top_cities.png" alt="05 top cities.png"><figcaption>05 top cities.png<span class="lab"></span></figcaption></figure><figure><img loading="lazy" src="assets/06_discount_impact.png" alt="06 discount impact.png"><figcaption>06 discount impact.png<span class="lab"></span></figcaption></figure><figure><img loading="lazy" src="assets/07_return_rate_by_category.png" alt="07 return rate by category.png"><figcaption>07 return rate by category.png<span class="lab"></span></figcaption></figure><figure><img loading="lazy" src="assets/08_correlation_heatmap.png" alt="08 correlation heatmap.png"><figcaption>08 correlation heatmap.png<span class="lab"></span></figcaption></figure><figure><img loading="lazy" src="assets/power_bi_dashboard_for_blinkit__sales_insights_and (2).jpg" alt="power bi dashboard for blinkit  sales insights and (2).jpg"><figcaption>power bi dashboard for blinkit  sales insights and (2).jpg<span class="lab">BLINKIT</span></figcaption></figure></div>
+
+  <h2 id="skills">Tools I work in</h2>
+  <div class="chips"><span class="chip">Advanced Excel</span><span class="chip">Automation</span><span class="chip">Batch Processing</span><span class="chip">Business Analysis</span><span class="chip">Business Insights</span><span class="chip">CSV</span><span class="chip">Communication</span><span class="chip">Customer Segmentation</span><span class="chip">DAX</span><span class="chip">Dashboarding</span><span class="chip">Data Cleaning</span><span class="chip">Data Ingestion</span><span class="chip">Data Modelling</span><span class="chip">Data Pipeline</span><span class="chip">Data Quality</span><span class="chip">Data Transformation</span><span class="chip">Data Visualization</span><span class="chip">Data-Driven Decision Making</span><span class="chip">ETL</span><span class="chip">ETL/ELT</span><span class="chip">Excel</span><span class="chip">Exploratory Data Analysis</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">JSON</span><span class="chip">Jupyter</span><span class="chip">KPI Analysis</span><span class="chip">MIS Reporting</span><span class="chip">MSSQL</span><span class="chip">Matplotlib</span><span class="chip">MySQL</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Parquet</span><span class="chip">Pivot Tables</span><span class="chip">PostgreSQL</span><span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">Python</span><span class="chip">Reporting</span><span class="chip">SQL</span><span class="chip">Seaborn</span><span class="chip">Stakeholder Management</span><span class="chip">Statistics</span><span class="chip">Trend Analysis</span><span class="chip">VLOOKUP</span></div>
+
+  <h2 id="contact">Contact</h2>
+  <p class="lede">Open to Data Analyst and Data Engineer roles across
+  India - remote or on site. Email is the fastest way to reach me.</p>
+  <div class="cta">
+    <a href="mailto:abhishekwagge6363@gmail.com">abhishekwagge6363@gmail.com</a>
+    <a class="alt" href="https://linkedin.com/in/linkedin.com/in/abhishekwagge" target="_blank">LinkedIn profile</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    Built by Abhishek Wagge. The charts on this page come from the analysis
+    code in the GitHub repositories - nothing here is a mock-up.
+  </div>
+</footer>
+</body>
+</html>
