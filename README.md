@@ -1,60 +1,32 @@
-# Portfolio Dashboard
+# 🌐 Data Analyst Portfolio Dashboard
 
-One page that shows the outcome of my data projects instead of the code that
-produced it. Every chart on the page is a real figure from one of my own
-analysis runs.
+> Personal portfolio showcasing real data analysis project outcomes — every chart is a live figure
 
-**Live page:** https://woxkrfw23y80k.space.mcode.io
+[![HTML](https://img.shields.io/badge/HTML5-Portfolio-E34F26?logo=html5)](https://abhiwagge.com)
+[![Live](https://img.shields.io/badge/Live-Portfolio-brightgreen)](https://abhiwagge.com)
 
-## Business Problem
+## 📌 About
 
-A recruiter who opens a GitHub profile sees repositories and code. The
-result - the chart that shows what the data actually said - is buried inside
-notebooks and image files. This page puts the finding first, next to the
-chart that proves it and a link to the code behind it.
+A one-page interactive portfolio built in HTML/CSS/JavaScript, where every visualisation is an actual result from one of my data projects — not sample data.
 
-## Dataset
+## 📊 Featured Projects
 
-The page is built from two sources, both of them my own work:
+| Project | Tools | Highlight |
+|---|---|---|
+| Amazon Sales 2025 | Python, SQL, Excel | ₹2.3Cr revenue analysed |
+| Blinkit Power BI | Power BI, DAX | 8,500+ items tracked |
+| Diwali Sales EDA | Python, Seaborn | 11,251 transactions |
+| Flipkart Analysis | Python, OSEMN | 15K+ products scored |
+| Hotel Analytics | MySQL, Excel | 37% cancellation fix |
+| Pizza Hut SQL | MySQL | 21,350 orders analysed |
 
-- the chart images stored inside my executed Jupyter notebooks (the real
-  matplotlib and seaborn figures from the analysis runs);
-- the PNG and JPG figures already committed to the analysis repositories
-  (the Amazon Sales dashboard charts and the Power BI screenshot).
+## 🛠️ Tech Stack
+`HTML5` · `CSS3` · `JavaScript` · `Chart.js` · `Bootstrap`
 
-There is no sample or mock data anywhere on the page: every image is a
-figure that one of my analyses produced.
+## 🔗 Links
+- 🌐 **Live Portfolio**: [abhiwagge.com](https://abhiwagge.com)
+- 💼 **LinkedIn**: [linkedin.com/in/abhiwagge](https://linkedin.com/in/abhiwagge)
+- 📧 **Email**: abhishekwagge6363@gmail.com
 
-## Method
-
-`index.html` is hand-written HTML, CSS and JavaScript - no framework and no
-CDN, so the page loads fast and stays readable as plain source. A build
-script walks the repositories, pulls the chart images out of the notebooks,
-copies them into `assets/` and writes the page with the real file names.
-
-## Key Insights
-
-The page carries the findings of five projects: quick-commerce demand for
-Blinkit, Diwali buyer segmentation, Flipkart price and discount behaviour,
-Pizza Hut category revenue, and hotel booking operations.
-
-## How to Run
-
-Open `index.html` in any browser, or serve the folder:
-
-```bash
-python -m http.server 8000
-```
-
-## Requirements
-
-- Python 3.9+ (only to rebuild the page from the notebooks)
-- A browser - the page itself is static HTML, CSS and JavaScript
-
-## Screenshots
-
-The page is the screenshot: it holds every chart from every project.
-
-## License
-
-MIT - see `LICENSE`.
+## 👤 Author
+**Abhishek Wagge** — Data Analyst | SQL · Python · Power BI · Excel
